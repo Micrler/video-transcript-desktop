@@ -1,0 +1,21 @@
+# Runtime data (sessions, caches, credentials, queue, logs)
+/data/
+*.log
+*.sqlite3
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local agent working state
+/.superpowers/
+
+# Local environments
+.venv/
+venv/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store

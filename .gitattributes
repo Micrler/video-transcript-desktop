@@ -1,0 +1,10 @@
+# Keep vendored source byte-for-byte stable on checkout
+vendor/** text eol=lf
+patches/** text eol=lf
+
+# Python sources in this project are maintained with LF
+*.py text eol=lf
+*.pyw text eol=lf
+
+# Binary assets
+*.png binary
